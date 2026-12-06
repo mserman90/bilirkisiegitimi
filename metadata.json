@@ -1,0 +1,6 @@
+{
+  "name": "Zirai Bilirkişilik Bilgi Portalı",
+  "description": "Ziraat ve gıda mühendisleri için HMK m.279 uyumlu bilirkişi raporu sihirbazı, uygunluk tarayıcı, eğitim modülleri, içtihat, mevzuat, kontrol listesi, UYAP rehberi ve verim cetvelleri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
